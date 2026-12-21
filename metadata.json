@@ -1,0 +1,6 @@
+{
+  "name": "Indah Juice — Sistem Manajemen & Kasir UMKM",
+  "description": "Aplikasi POS kasir tunai, manajemen produk, stok bahan, laporan penjualan, dan pengguna untuk UMKM Indah Juice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

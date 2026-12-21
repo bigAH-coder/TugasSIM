@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil &amp; Pengaturan — Indah Juice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e29af28e7d99732===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF8A00',
+        'on-primary': '#2F1500',
+        'primary-container': '#FFEDE3',
+        'on-primary-container': '#6F3900',
+        'primary-text': '#914C00',
+        'secondary': '#34C759',
+        'on-secondary': '#002107',
+        'secondary-container': '#C6FFC5',
+        'on-secondary-container': '#003911',
+        'secondary-text': '#006E28',
+        'accent': '#FFD54F',
+        'on-accent': '#241A00',
+        'accent-container': '#FFEFCC',
+        'on-accent-container': '#574500',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#BEFFDB',
+        'on-success-container': '#003824',
+        'danger': '#EF4444',
+        'on-danger': '#410004',
+        'danger-container': '#FFEDEB',
+        'on-danger-container': '#930013',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 min-h-screen bg-surface border-r border-outline-variant z-30">
+      <div class="p-gutter-md border-b border-outline-variant flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWKOD-GB5EWKLQcqBCzOGqzKWE_03U4gqMmtdp5dlY66i4R4OANn5C3xWzyMJuFidU5CzlJsV1YD51yn_Rb6_ujRL9iAVIthVsMlrW5uj8tx6GmedBYmFIglb3gqpmOEpsvVPjlgNP_6CNh7ZshxaX4NX_sNnwCF7rV2ZpXby4xmoOvyN3OG0vmHY1WkEufx6RFmTXfS-fLGhqmxpkDEjIE2xRjkUtWY6dnwnvVyfgbjyvUnRXyIx5AWg" alt="Logo Indah Juice" class="w-10 h-10 rounded object-cover border border-outline-variant" data-stitch-original-src="b860edc5de604357===../../images/indah_juice_logo.jpg">
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">INDAH JUICE</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">15.00–00.00 WIB</p>
+        </div>
+      </div>
+      <nav class="flex-1 p-gutter-sm flex flex-col gap-gutter-xs overflow-y-auto" aria-label="Menu Utama">
+        <a href="../02-owner-dashboard/OwnerDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">dashboard</span>
+          <span data-design-text-token="label-lg">Dashboard</span>
+        </a>
+        <a href="../05-pos-kasir/PosKasir.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">point_of_sale</span>
+          <span data-design-text-token="label-lg">Transaksi POS</span>
+        </a>
+        <a href="../03-produk-list/ProdukList.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">local_cafe</span>
+          <span data-design-text-token="label-lg">Daftar Produk</span>
+        </a>
+        <a href="../09-manajemen-stok/ManajemenStok.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+          <span data-design-text-token="label-lg">Manajemen Stok</span>
+        </a>
+        <a href="../08-riwayat-transaksi/RiwayatTransaksi.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+          <span data-design-text-token="label-lg">Riwayat Transaksi</span>
+        </a>
+        <a href="../10-laporan-penjualan/LaporanPenjualan.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">bar_chart</span>
+          <span data-design-text-token="label-lg">Laporan Penjualan</span>
+        </a>
+        <a href="../11-produk-terlaris/ProdukTerlaris.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">trending_up</span>
+          <span data-design-text-token="label-lg">Produk Terlaris</span>
+        </a>
+        <a href="../12-manajemen-pengguna/ManajemenPengguna.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">group</span>
+          <span data-design-text-token="label-lg">Pengguna</span>
+        </a>
+        <a href="../13-profil-pengaturan/ProfilPengaturan.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]">settings</span>
+          <span data-design-text-token="label-lg">Profil &amp; Pengaturan</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="flex-1 lg:pl-64 flex flex-col min-h-screen">
+      <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWKOD-GB5EWKLQcqBCzOGqzKWE_03U4gqMmtdp5dlY66i4R4OANn5C3xWzyMJuFidU5CzlJsV1YD51yn_Rb6_ujRL9iAVIthVsMlrW5uj8tx6GmedBYmFIglb3gqpmOEpsvVPjlgNP_6CNh7ZshxaX4NX_sNnwCF7rV2ZpXby4xmoOvyN3OG0vmHY1WkEufx6RFmTXfS-fLGhqmxpkDEjIE2xRjkUtWY6dnwnvVyfgbjyvUnRXyIx5AWg" alt="Logo Indah Juice" class="w-9 h-9 rounded object-cover border border-outline-variant lg:hidden" data-stitch-original-src="b860edc5de604357===../../images/indah_juice_logo.jpg">
+          <div>
+            <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Profil &amp; Pengaturan</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Informasi UMKM &amp; Keamanan Akun</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-page-margin pb-24 lg:pb-gutter-xl max-w-3xl w-full mx-auto flex flex-col gap-gutter-md">
+        <!-- Data UMKM -->
+        <section class="bg-surface border border-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWKOD-GB5EWKLQcqBCzOGqzKWE_03U4gqMmtdp5dlY66i4R4OANn5C3xWzyMJuFidU5CzlJsV1YD51yn_Rb6_ujRL9iAVIthVsMlrW5uj8tx6GmedBYmFIglb3gqpmOEpsvVPjlgNP_6CNh7ZshxaX4NX_sNnwCF7rV2ZpXby4xmoOvyN3OG0vmHY1WkEufx6RFmTXfS-fLGhqmxpkDEjIE2xRjkUtWY6dnwnvVyfgbjyvUnRXyIx5AWg" alt="Logo Indah Juice" class="w-14 h-14 rounded-lg object-cover border border-outline-variant" data-stitch-original-src="b860edc5de604357===../../images/indah_juice_logo.jpg">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">UMKM Indah Juice</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kelola Penjualan dan Operasional dengan Mudah</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Alamat Usaha</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Jl. Sunan Giri No. 66, Kebomas</p>
+            </div>
+            <div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Jam Operasional</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">15.00 – 00.00 WIB (Setiap Hari)</p>
+            </div>
+            <div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Metode Pembayaran</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Tunai (Internal POS)</p>
+            </div>
+            <div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Jumlah Karyawan</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">3 Karyawan + 1 Pemilik Usaha</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Ganti Password -->
+        <section class="bg-surface border border-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Ganti Password</h2>
+          <div id="pwd-toast" hidden role="status" class="bg-success-container text-on-success-container rounded p-gutter-sm font-label text-label-md">Password berhasil diperbarui.</div>
+          <form onsubmit="savePwd(event)" class="flex flex-col gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password Saat Ini</span>
+              <input type="password" required placeholder="••••••••" class="min-h-[44px] px-gutter-md rounded bg-surface border border-outline text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password Baru</span>
+              <input type="password" required placeholder="Minimal 6 karakter" class="min-h-[44px] px-gutter-md rounded bg-surface border border-outline text-body-md">
+            </label>
+            <button type="submit" class="mt-gutter-xs min-h-[44px] px-gutter-md rounded bg-primary text-on-primary font-label text-label-lg self-start">Simpan Password</button>
+          </form>
+        </section>
+
+        <!-- Logout -->
+        <section class="bg-surface border border-outline-variant rounded-md p-gutter-md shadow-sm flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Keluar dari Aplikasi</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Pastikan transaksi terakhir sudah tersimpan sebelum logout.</p>
+          </div>
+          <a href="../01-login/Login.html" class="min-h-[44px] px-gutter-md rounded bg-danger text-on-danger font-label text-label-lg inline-flex items-center gap-gutter-xs shrink-0">
+            <span class="material-symbols-outlined text-[18px]">logout</span>
+            <span data-design-text-token="label-lg">Logout</span>
+          </a>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-surface border-t border-outline-variant grid grid-cols-5" aria-label="Navigasi Bawah">
+      <a href="../02-owner-dashboard/OwnerDashboard.html" class="flex flex-col items-center justify-center py-gutter-sm text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
+      </a>
+      <a href="../05-pos-kasir/PosKasir.html" class="flex flex-col items-center justify-center py-gutter-sm text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">point_of_sale</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Kasir</span>
+      </a>
+      <a href="../03-produk-list/ProdukList.html" class="flex flex-col items-center justify-center py-gutter-sm text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">local_cafe</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Produk</span>
+      </a>
+      <a href="../09-manajemen-stok/ManajemenStok.html" class="flex flex-col items-center justify-center py-gutter-sm text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">inventory_2</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Stok</span>
+      </a>
+      <a href="../10-laporan-penjualan/LaporanPenjualan.html" class="flex flex-col items-center justify-center py-gutter-sm text-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">bar_chart</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Laporan</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    function savePwd(e) {
+      e.preventDefault();
+      document.getElementById('pwd-toast').hidden = false;
+    }
+  </script>
+
+
+</body></html>

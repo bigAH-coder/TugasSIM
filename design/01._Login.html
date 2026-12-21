@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — Indah Juice Digital Management System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e29af28e7d99732===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF8A00',
+        'on-primary': '#2F1500',
+        'primary-container': '#FFEDE3',
+        'on-primary-container': '#6F3900',
+        'primary-text': '#914C00',
+        'secondary': '#34C759',
+        'on-secondary': '#002107',
+        'secondary-container': '#C6FFC5',
+        'on-secondary-container': '#003911',
+        'secondary-text': '#006E28',
+        'accent': '#FFD54F',
+        'on-accent': '#241A00',
+        'accent-container': '#FFEFCC',
+        'on-accent-container': '#574500',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#BEFFDB',
+        'on-success-container': '#003824',
+        'danger': '#EF4444',
+        'on-danger': '#410004',
+        'danger-container': '#FFEDEB',
+        'on-danger-container': '#930013',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+  <main class="min-h-screen flex flex-col items-center justify-center px-page-margin py-gutter-xl">
+    <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+
+      <!-- Brand Identity -->
+      <header class="flex flex-col items-center text-center gap-gutter-sm">
+        <div class="w-20 h-20 rounded-xl bg-surface border border-outline-variant shadow-sm p-gutter-xs flex items-center justify-center overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWKOD-GB5EWKLQcqBCzOGqzKWE_03U4gqMmtdp5dlY66i4R4OANn5C3xWzyMJuFidU5CzlJsV1YD51yn_Rb6_ujRL9iAVIthVsMlrW5uj8tx6GmedBYmFIglb3gqpmOEpsvVPjlgNP_6CNh7ZshxaX4NX_sNnwCF7rV2ZpXby4xmoOvyN3OG0vmHY1WkEufx6RFmTXfS-fLGhqmxpkDEjIE2xRjkUtWY6dnwnvVyfgbjyvUnRXyIx5AWg" alt="Logo Indah Juice" class="w-full h-full object-cover rounded-lg" data-stitch-original-src="b860edc5de604357===../../images/indah_juice_logo.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">INDAH JUICE</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Kelola Penjualan dan Operasional dengan Mudah</p>
+        </div>
+      </header>
+
+      <!-- Session Expired Banner (Edge Case) -->
+      <div id="session-expired-banner" hidden role="alert" class="bg-accent-container border border-accent rounded-md p-gutter-md flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-on-accent-container shrink-0 mt-0.5">schedule</span>
+        <div class="flex-1">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-accent-container">Sesi Anda Telah Berakhir</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-accent-container">Demi keamanan kasir, silakan masuk kembali untuk melanjutkan.</p>
+        </div>
+      </div>
+
+      <!-- Login Card -->
+      <section class="bg-surface border border-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Masuk ke Sistem</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">Internal UMKM</span>
+        </div>
+
+        <!-- Login Error Alert (Edge Case) -->
+        <div id="login-error-alert" hidden role="alert" class="bg-danger-container border border-danger rounded p-gutter-sm flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-on-danger-container shrink-0">error</span>
+          <div class="flex-1">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-danger-container">Login Gagal</p>
+            <p id="login-error-msg" data-design-text-token="body-sm" class="font-body text-body-sm text-on-danger-container">Username atau password tidak sesuai. Periksa kembali akun Anda.</p>
+          </div>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-gutter-md" onsubmit="handleLogin(event)">
+          <!-- Username -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Username</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">person</span>
+              <input id="username-input" type="text" value="owner.indah" placeholder="Masukkan username" autocomplete="username" class="w-full min-h-[44px] pl-10 pr-gutter-md py-gutter-sm rounded bg-surface border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </div>
+          </label>
+
+          <!-- Password -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</span>
+              <button type="button" onclick="openForgotModal()" class="font-label text-label-sm text-primary-text hover:underline">
+                <span data-design-text-token="label-sm">Lupa Password?</span>
+              </button>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="password-input" type="password" value="indah2026" placeholder="Masukkan password" autocomplete="current-password" class="w-full min-h-[44px] pl-10 pr-11 py-gutter-sm rounded bg-surface border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              <button type="button" onclick="togglePassword()" aria-label="Tampilkan password" class="absolute right-2 w-8 h-8 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container">
+                <span id="eye-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- Quick Demo Role Selector -->
+          <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Pilih Akun Demo Cepat:</span>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button type="button" onclick="fillRole(&#39;owner&#39;)" class="min-h-10 px-gutter-sm py-gutter-xs rounded bg-surface border border-outline text-on-surface hover:border-primary flex items-center justify-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-primary-text">shield_person</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Owner</span>
+              </button>
+              <button type="button" onclick="fillRole(&#39;kasir&#39;)" class="min-h-10 px-gutter-sm py-gutter-xs rounded bg-surface border border-outline text-on-surface hover:border-primary flex items-center justify-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px] text-secondary-text">point_of_sale</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Karyawan</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" id="login-btn" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary shadow-sm hover:opacity-90 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Masuk</span>
+          </button>
+        </form>
+
+        <!-- Edge Case Preview Controls -->
+        <div class="pt-gutter-sm border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Simulasi State:</span>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <button type="button" onclick="triggerErrorState()" class="px-gutter-sm py-gutter-xs rounded bg-danger-container text-on-danger-container font-label text-label-sm">Login Gagal</button>
+            <button type="button" onclick="triggerSessionExpired()" class="px-gutter-sm py-gutter-xs rounded bg-accent-container text-on-accent-container font-label text-label-sm">Session Expired</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer Info -->
+      <footer class="text-center flex flex-col gap-gutter-xs">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Jl. Sunan Giri No. 66, Kebomas • Jam Buka 15.00–00.00 WIB</p>
+      </footer>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div id="forgot-modal" hidden class="fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-page-margin">
+      <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg max-w-sm w-full shadow-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Lupa Password?</h3>
+          <button type="button" onclick="closeForgotModal()" aria-label="Tutup" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Untuk keamanan sistem internal UMKM Indah Juice, silakan hubungi Pemilik Usaha (Owner) untuk mereset password akun karyawan Anda.
+        </p>
+        <button type="button" onclick="closeForgotModal()" class="w-full min-h-[44px] rounded bg-primary text-on-primary font-label text-label-lg">Mengerti</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function fillRole(role) {
+      document.getElementById('login-error-alert').hidden = true;
+      document.getElementById('session-expired-banner').hidden = true;
+      if (role === 'owner') {
+        document.getElementById('username-input').value = 'owner.indah';
+        document.getElementById('password-input').value = 'indah2026';
+      } else {
+        document.getElementById('username-input').value = 'kasir.indah1';
+        document.getElementById('password-input').value = 'kasir2026';
+      }
+    }
+    function togglePassword() {
+      const inp = document.getElementById('password-input');
+      const icon = document.getElementById('eye-icon');
+      if (inp.type === 'password') {
+        inp.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        inp.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+    function handleLogin(e) {
+      e.preventDefault();
+      const user = document.getElementById('username-input').value.trim();
+      const pass = document.getElementById('password-input').value.trim();
+      if (!user || !pass) {
+        triggerErrorState('Username dan password wajib diisi.');
+        return;
+      }
+      if (user.toLowerCase().includes('kasir')) {
+        window.location.href = '../05-pos-kasir/PosKasir.html';
+      } else {
+        window.location.href = '../02-owner-dashboard/OwnerDashboard.html';
+      }
+    }
+    function triggerErrorState(msg) {
+      document.getElementById('session-expired-banner').hidden = true;
+      document.getElementById('login-error-msg').textContent = msg || 'Username atau password tidak sesuai. Periksa kembali akun Anda.';
+      document.getElementById('login-error-alert').hidden = false;
+    }
+    function triggerSessionExpired() {
+      document.getElementById('login-error-alert').hidden = true;
+      document.getElementById('session-expired-banner').hidden = false;
+    }
+    function openForgotModal() { document.getElementById('forgot-modal').hidden = false; }
+    function closeForgotModal() { document.getElementById('forgot-modal').hidden = true; }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Produk — Indah Juice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e29af28e7d99732===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF8A00',
+        'on-primary': '#2F1500',
+        'primary-container': '#FFEDE3',
+        'on-primary-container': '#6F3900',
+        'primary-text': '#914C00',
+        'secondary': '#34C759',
+        'on-secondary': '#002107',
+        'secondary-container': '#C6FFC5',
+        'on-secondary-container': '#003911',
+        'secondary-text': '#006E28',
+        'accent': '#FFD54F',
+        'on-accent': '#241A00',
+        'accent-container': '#FFEFCC',
+        'on-accent-container': '#574500',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#BEFFDB',
+        'on-success-container': '#003824',
+        'danger': '#EF4444',
+        'on-danger': '#410004',
+        'danger-container': '#FFEDEB',
+        'on-danger-container': '#930013',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+  <!-- Task Flow Header -->
+  <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-sm">
+    <div class="max-w-lg mx-auto flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../03-produk-list/ProdukList.html" aria-label="Kembali ke Daftar Produk" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Tambah / Edit Produk</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Khusus Hak Akses Pemilik (Owner)</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-lg mx-auto p-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+    <!-- Validation Error Banner -->
+    <div id="form-error" hidden role="alert" class="bg-danger-container border border-danger rounded-md p-gutter-md flex items-start gap-gutter-sm">
+      <span class="material-symbols-outlined text-[20px] text-on-danger-container shrink-0">error</span>
+      <p id="form-error-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-danger-container">Lengkapi nama produk dan harga jual dengan benar.</p>
+    </div>
+
+    <form onsubmit="submitProduct(event)" class="bg-surface border border-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+      <!-- Nama Produk -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nama Produk</span>
+        <input id="prod-name" type="text" value="Jus Alpukat" placeholder="Contoh: Jus Alpukat" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded bg-surface border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+      </label>
+
+      <!-- Kategori -->
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kategori Produk</span>
+        <select id="prod-cat" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded bg-surface border border-outline text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          <option value="Makanan">Makanan</option>
+          <option value="Minuman">Minuman</option>
+          <option value="Jus Buah" selected>Jus Buah</option>
+        </select>
+      </label>
+
+      <!-- Harga -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="number" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Harga Jual (Rp)</span>
+        <div class="relative flex items-center">
+          <span class="font-label text-label-md text-on-surface-variant absolute left-3">Rp</span>
+          <input id="prod-price" type="number" inputmode="numeric" value="15000" min="1000" step="500" class="w-full min-h-[44px] pl-10 pr-gutter-md py-gutter-sm rounded bg-surface border border-outline text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+        </div>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Perubahan harga hanya dapat disimpan oleh Owner.</span>
+      </label>
+
+      <!-- Status -->
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Status Ketersediaan</span>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex items-center gap-gutter-sm p-gutter-sm rounded border border-outline bg-surface-container-low cursor-pointer">
+            <input type="radio" name="status" value="Tersedia" checked class="text-primary focus:ring-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Tersedia</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm p-gutter-sm rounded border border-outline bg-surface-container-low cursor-pointer">
+            <input type="radio" name="status" value="Habis" class="text-danger focus:ring-danger">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Habis</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+        <a href="../03-produk-list/ProdukList.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md py-gutter-sm rounded bg-surface border border-outline text-on-surface hover:bg-surface-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Batal</span>
+        </a>
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-sm rounded bg-primary text-on-primary shadow-sm hover:opacity-90">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">save</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Simpan</span>
+        </button>
+      </div>
+    </form>
+  </main>
+
+  <script>
+    function submitProduct(e) {
+      e.preventDefault();
+      const name = document.getElementById('prod-name').value.trim();
+      const price = parseInt(document.getElementById('prod-price').value, 10);
+      if (!name || isNaN(price) || price <= 0) {
+        document.getElementById('form-error').hidden = false;
+        return;
+      }
+      window.location.href = '../03-produk-list/ProdukList.html';
+    }
+  </script>
+
+
+</body></html>

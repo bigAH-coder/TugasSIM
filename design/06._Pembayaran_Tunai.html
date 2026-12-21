@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran Tunai — Indah Juice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e29af28e7d99732===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF8A00',
+        'on-primary': '#2F1500',
+        'primary-container': '#FFEDE3',
+        'on-primary-container': '#6F3900',
+        'primary-text': '#914C00',
+        'secondary': '#34C759',
+        'on-secondary': '#002107',
+        'secondary-container': '#C6FFC5',
+        'on-secondary-container': '#003911',
+        'secondary-text': '#006E28',
+        'accent': '#FFD54F',
+        'on-accent': '#241A00',
+        'accent-container': '#FFEFCC',
+        'on-accent-container': '#574500',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#BEFFDB',
+        'on-success-container': '#003824',
+        'danger': '#EF4444',
+        'on-danger': '#410004',
+        'danger-container': '#FFEDEB',
+        'on-danger-container': '#930013',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+  <!-- Task Flow Header -->
+  <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-sm">
+    <div class="max-w-lg mx-auto flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../05-pos-kasir/PosKasir.html" aria-label="Kembali ke Kasir POS" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Pembayaran Tunai</h1>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">TRX-20261213-025</p>
+        </div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">Tunai</span>
+    </div>
+  </header>
+
+  <main class="max-w-lg mx-auto p-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+    <!-- Ringkasan Pesanan -->
+    <section class="bg-surface border border-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between pb-gutter-xs border-b border-outline-variant">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Rincian Pesanan</h2>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">4 item</span>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">2x Jus Alpukat</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">Rp30.000</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">1x Cilok</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">Rp10.000</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">1x Milo</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">Rp8.000</span>
+        </div>
+      </div>
+      <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Total Bayar</span>
+        <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary-text tabular-nums">Rp48.000</span>
+      </div>
+    </section>
+
+    <!-- Input Uang Diterima -->
+    <section class="bg-surface border border-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Uang Diterima (Rp)</span>
+        <div class="relative flex items-center">
+          <span class="font-title text-title-md text-on-surface-variant absolute left-3">Rp</span>
+          <input id="cash-input" type="number" inputmode="numeric" value="50000" oninput="calcChange()" class="w-full min-h-[52px] pl-11 pr-gutter-md py-gutter-sm rounded bg-surface border border-outline font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+        </div>
+      </label>
+
+      <!-- Quick Cash Chips -->
+      <div class="flex flex-wrap gap-gutter-xs">
+        <button type="button" onclick="setCash(48000)" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-surface-container-high">Uang Pas</button>
+        <button type="button" onclick="setCash(50000)" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md tabular-nums">Rp50.000</button>
+        <button type="button" onclick="setCash(100000)" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-md tabular-nums hover:bg-surface-container-high">Rp100.000</button>
+        <button type="button" onclick="setCash(40000)" class="min-h-10 px-gutter-md py-gutter-xs rounded-full bg-danger-container text-on-danger-container font-label text-label-md tabular-nums">Simulasi Kurang (Rp40.000)</button>
+      </div>
+
+      <!-- Pembayaran Kurang Alert (Edge Case) -->
+      <div id="underpay-alert" hidden role="alert" class="bg-danger-container border border-danger rounded p-gutter-sm flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-on-danger-container shrink-0">error</span>
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-danger-container">Pembayaran Kurang</p>
+          <p id="underpay-msg" data-design-text-token="body-sm" class="font-body text-body-sm text-on-danger-container">Uang diterima kurang Rp8.000 dari total tagihan.</p>
+        </div>
+      </div>
+
+      <!-- Uang Kembalian Otomatis -->
+      <div id="change-box" class="bg-success-container rounded-md p-gutter-md flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-success-container">Uang Kembalian</span>
+        <span id="change-amount" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-success-container tabular-nums">Rp2.000</span>
+      </div>
+
+      <!-- Actions -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-xs">
+        <a href="../05-pos-kasir/PosKasir.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-md rounded bg-surface border border-outline text-on-surface font-label text-label-lg hover:bg-surface-container">
+          <span data-design-text-token="label-lg">Ubah Pesanan</span>
+        </a>
+        <button id="confirm-pay-btn" type="button" onclick="confirmPayment()" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded bg-primary text-on-primary font-label text-label-lg shadow-sm hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed">
+          <span class="material-symbols-outlined text-[20px]">check_circle</span>
+          <span data-design-text-token="label-lg">Konfirmasi Bayar</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const totalDue = 48000;
+    function formatRp(n) {
+      return 'Rp' + Math.abs(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+    function setCash(val) {
+      document.getElementById('cash-input').value = val;
+      calcChange();
+    }
+    function calcChange() {
+      const cash = parseInt(document.getElementById('cash-input').value, 10) || 0;
+      const diff = cash - totalDue;
+      const alertBox = document.getElementById('underpay-alert');
+      const changeBox = document.getElementById('change-box');
+      const btn = document.getElementById('confirm-pay-btn');
+      if (diff < 0) {
+        alertBox.hidden = false;
+        changeBox.hidden = true;
+        document.getElementById('underpay-msg').textContent = 'Uang diterima kurang ' + formatRp(diff) + ' dari total tagihan.';
+        btn.disabled = true;
+      } else {
+        alertBox.hidden = true;
+        changeBox.hidden = false;
+        document.getElementById('change-amount').textContent = formatRp(diff);
+        btn.disabled = false;
+      }
+    }
+    function confirmPayment() {
+      window.location.href = '../07-transaksi-berhasil/TransaksiBerhasil.html';
+    }
+    calcChange();
+  </script>
+
+
+</body></html>

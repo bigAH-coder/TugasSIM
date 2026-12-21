@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaksi Berhasil — Indah Juice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e29af28e7d99732===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF8A00',
+        'on-primary': '#2F1500',
+        'primary-container': '#FFEDE3',
+        'on-primary-container': '#6F3900',
+        'primary-text': '#914C00',
+        'secondary': '#34C759',
+        'on-secondary': '#002107',
+        'secondary-container': '#C6FFC5',
+        'on-secondary-container': '#003911',
+        'secondary-text': '#006E28',
+        'accent': '#FFD54F',
+        'on-accent': '#241A00',
+        'accent-container': '#FFEFCC',
+        'on-accent-container': '#574500',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#10B981',
+        'on-success': '#002113',
+        'success-container': '#BEFFDB',
+        'on-success-container': '#003824',
+        'danger': '#EF4444',
+        'on-danger': '#410004',
+        'danger-container': '#FFEDEB',
+        'on-danger-container': '#930013',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+  <main class="min-h-screen flex flex-col items-center justify-center p-page-margin py-gutter-xl">
+    <div class="w-full max-w-md flex flex-col gap-gutter-md">
+
+      <!-- Success Card -->
+      <section class="bg-surface border border-outline-variant rounded-lg p-gutter-lg shadow-sm text-center flex flex-col items-center gap-gutter-md">
+        <div class="w-16 h-16 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[36px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Transaksi Berhasil!</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pembayaran tunai telah dicatat ke dalam sistem.</p>
+        </div>
+
+        <!-- Ringkasan Pembayaran -->
+        <div class="w-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm text-left">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Nomor Transaksi</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface">TRX-20261213-025</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Total Pembayaran</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">Rp48.000</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Uang Diterima</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">Rp50.000</span>
+          </div>
+          <div class="pt-gutter-xs border-t border-outline-variant flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-secondary-text">Kembalian</span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-secondary-text tabular-nums">Rp2.000</span>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="toggleReceipt()" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded bg-surface border border-outline text-on-surface font-label text-label-lg hover:bg-surface-container">
+            <span class="material-symbols-outlined text-[20px]">receipt</span>
+            <span data-design-text-token="label-lg">Cetak Struk</span>
+          </button>
+          <a href="../05-pos-kasir/PosKasir.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded bg-primary text-on-primary font-label text-label-lg shadow-sm hover:opacity-90">
+            <span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+            <span data-design-text-token="label-lg">Transaksi Baru</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Struk Digital Preview -->
+      <section id="receipt-preview" hidden class="bg-surface border border-dashed border-outline rounded-md p-gutter-md font-mono text-mono-md text-on-surface flex flex-col gap-gutter-xs">
+        <div class="text-center pb-gutter-xs border-b border-dashed border-outline">
+          <p class="font-bold">INDAH JUICE</p>
+          <p class="text-body-sm text-on-surface-variant">Jl. Sunan Giri No. 66, Kebomas</p>
+          <p class="text-body-sm text-on-surface-variant">13 Des 2026 • 21:28 WIB • Kasir: Siti</p>
+        </div>
+        <div class="flex justify-between"><span>2x Jus Alpukat</span><span class="tabular-nums">Rp30.000</span></div>
+        <div class="flex justify-between"><span>1x Cilok</span><span class="tabular-nums">Rp10.000</span></div>
+        <div class="flex justify-between"><span>1x Milo</span><span class="tabular-nums">Rp8.000</span></div>
+        <div class="pt-gutter-xs border-t border-dashed border-outline flex justify-between font-bold"><span>TOTAL</span><span class="tabular-nums">Rp48.000</span></div>
+        <div class="flex justify-between"><span>TUNAI</span><span class="tabular-nums">Rp50.000</span></div>
+        <div class="flex justify-between"><span>KEMBALI</span><span class="tabular-nums">Rp2.000</span></div>
+        <p class="text-center text-body-sm text-on-surface-variant pt-gutter-xs">Terima kasih telah berkunjung!</p>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    function toggleReceipt() {
+      const el = document.getElementById('receipt-preview');
+      el.hidden = !el.hidden;
+    }
+  </script>
+
+
+</body></html>
